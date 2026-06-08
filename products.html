@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All Products | GreenVine Market</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+/>
+
+  <link rel="stylesheet" href="/src/style.css">
+
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+  </style>
+</head>
+
+<body class="bg-gray-50 text-gray-800 antialiased">
+
+ <!-- HEADER -->
+<header class="bg-green-700 text-white shadow-md sticky top-0 z-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex justify-between items-center h-16">
+
+        <!-- Theme Toggle (Visible on both desktop and mobile) -->
+    <button id="theme-toggle" 
+    class="p-2 rounded-full text-white hover:text-green-300 focus:outline-none focus:ring-2 focus:ring-green-300 transition"
+    aria-label="Toggle dark mode">
+    <i id="theme-icon" class="fas fa-moon text-xl"></i>
+    </button>
+      
+      <!-- Logo -->
+      <div class="flex items-center space-x-2">
+        <img src="./Images/logo.png" alt="GreenVine Market Logo" class="h-10 w-10 object-contain">
+        <a href="./index.html" class="text-2xl font-bold hover:text-green-300 transition">GreenVine Market</a>
+      </div>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden md:flex space-x-6 font-medium">
+        <a href="./index.html" class="hover:text-green-300 transition p-2 rounded-lg" aria-current="page">Home</a>
+        <a href="./products.html" class="hover:text-green-300 transition p-2 rounded-lg">Shop</a>
+        <a href="./subcription.html" class="hover:text-green-300 transition p-2 rounded-lg">Subscription</a>
+        <a href="./about.html" class="hover:text-green-300 transition p-2 rounded-lg">Our Mission</a>
+        <a href="./contact.html" class="hover:text-green-300 transition p-2 rounded-lg">Contact</a>
+      </nav>
+
+     
+      <button id="mobile-menu-button" class="md:hidden flex items-center p-2 rounded-md focus:outline-none focus:ring-2 focus:ring-inset focus:ring-green-300" aria-label="Toggle menu" aria-expanded="false">
+       
+        <svg id="hamburger-icon" class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      
+        <svg id="close-icon" class="h-6 w-6 hidden" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+        </svg>
+      </button>
+
+    </div>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="hidden md:hidden bg-green-600">
+    <div class="px-2 pt-2 pb-3 space-y-1">
+      <a href="./index.html" class="block text-white bg-green-800 rounded-md py-2 px-3 font-medium" aria-current="page">Home</a>
+      <a href="./products.html" class="block text-white hover:bg-green-700 rounded-md py-2 px-3 font-medium">Shop</a>
+      <a href="./subcription.html" class="block text-white hover:bg-green-700 rounded-md py-2 px-3 font-medium">Subscription</a>
+      <a href="./about.html" class="block text-white hover:bg-green-700 rounded-md py-2 px-3 font-medium">Our Mission</a>
+      <a href="./contact.html" class="block text-white hover:bg-green-700 rounded-md py-2 px-3 font-medium">Contact</a>
+    </div>
+  </div>
+</header>
+
+
+
+<!----- -----------------------------------------------------------products ----------------------------------------------------------------------------->
+ 
+<main>
+
+  <!-- CATEGORY 1 -->
+  <section class="bg-white py-12">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-3xl font-bold text-center text-gray-800 mb-2">🌿 Personal Care</h2>
+      <p class="text-center text-gray-500 mb-8">Eco-friendly essentials to keep you fresh naturally.</p>
+      <div class="grid grid-cols-2 md:grid-cols-3 gap-6">
+        <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition">
+          <img src="./Images/soap.jpg" alt="Zero-waste soap" class="w-full h-48 object-cover">
+          <div class="p-4"><h3 class="font-semibold">Zero-Waste Soap</h3><p class="text-green-600">$8.99</p></div>
+        </div>
+        <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition">
+          <img src="./Images/natural-herb-garden-shampoo-bar-2.webp" alt="Natural shampoo bar" class="w-full h-48 object-cover">
+          <div class="p-4"><h3 class="font-semibold">Shampoo Bar</h3><p class="text-green-600">$9.49</p></div>
+        </div>
+        <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition">
+          <img src="./Images/kid_brush_1.webp" alt="Bamboo brush" class="w-full h-48 object-cover">
+          <div class="p-4"><h3 class="font-semibold">Bamboo Toothbrush</h3><p class="text-green-600">$4.50</p></div>
+        </div>
+        <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition">
+          <img src="./Images/organiclotion.jpeg" alt="Natural lotion" class="w-full h-48 object-cover">
+          <div class="p-4"><h3 class="font-semibold">Organic Lotion</h3><p class="text-green-600">$14.99</p></div>
+        </div>
+        <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition">
+          <img src="./Images/Organic+Deodorant+-+Amber+and+Rose+02.webp" alt="Eco deodorant" class="w-full h-48 object-cover">
+          <div class="p-4"><h3 class="font-semibold">Natural Deodorant</h3><p class="text-green-600">$7.50</p></div>
+        </div>
+        <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition">
+          <img src="./Images/Lavender_Lip_Balm_.webp" alt="Organic lip balm" class="w-full h-48 object-cover">
+          <div class="p-4"><h3 class="font-semibold">Organic Lip Balm</h3><p class="text-green-600">$5.25</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORY 2 -->
+  <section class="bg-green-50 py-12">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-3xl font-bold text-center text-gray-800 mb-2">🏡 Home Essentials</h2>
+      <p class="text-center text-gray-500 mb-8">Eco-conscious home goods for sustainable living.</p>
+      <div class="grid grid-cols-2 md:grid-cols-3 gap-6">
+        <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition">
+          <img src="./Images/candle.jpg" alt="Soy candle" class="w-full h-48 object-cover">
+          <div class="p-4"><h3 class="font-semibold">Soy Wax Candle</h3><p class="text-green-600">$10.99</p></div>
+        </div>
+        <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition">
+          <img src="./Images/aroma.jpg" alt="Aroma diffuser" class="w-full h-48 object-cover">
+          <div class="p-4"><h3 class="font-semibold">Aroma Diffuser</h3><p class="text-green-600">$18.99</p></div>
+        </div>
+        <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition">
+          <img src="./Images/cleanningcloth.jpg" alt="Reusable cleaning cloths" class="w-full h-48 object-cover">
+          <div class="p-4"><h3 class="font-semibold">Reusable Cleaning Cloths</h3><p class="text-green-600">$6.99</p></div>
+        </div>
+        <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition">
+          <img src="./Images/detregent.jpg" alt="Natural detergent" class="w-full h-48 object-cover">
+          <div class="p-4"><h3 class="font-semibold">Natural Laundry Detergent</h3><p class="text-green-600">$13.49</p></div>
+        </div>
+        <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition">
+          <img src="./Images/FloorCleaner.webp" alt="Eco floor cleaner" class="w-full h-48 object-cover">
+          <div class="p-4"><h3 class="font-semibold">Eco Floor Cleaner</h3><p class="text-green-600">$11.00</p></div>
+        </div>
+        <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition">
+          <img src="./Images/banmbooduster.jpeg" alt="Bamboo duster" class="w-full h-48 object-cover">
+          <div class="p-4"><h3 class="font-semibold">Bamboo Duster</h3><p class="text-green-600">$8.75</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORY 3 -->
+  <section class="bg-white py-12">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-3xl font-bold text-center text-gray-800 mb-2">🍽️ Kitchen & Cleaning</h2>
+      <p class="text-center text-gray-500 mb-8">Sustainable kitchen products for a greener home.</p>
+      <div class="grid grid-cols-2 md:grid-cols-3 gap-6">
+        <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition">
+          <img src="./Images/Sponges.jpg" alt="Compostable sponges" class="w-full h-48 object-cover">
+          <div class="p-4"><h3 class="font-semibold">Compostable Sponges</h3><p class="text-green-600">$5.99</p></div>
+        </div>
+        <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition">
+          <img src="./Images/bottle.jpg" alt="Glass water bottle" class="w-full h-48 object-cover">
+          <div class="p-4"><h3 class="font-semibold">Glass Water Bottle</h3><p class="text-green-600">$9.99</p></div>
+        </div>
+        <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition">
+          <img src="./Images/dishbrush.jpeg" alt="Wood dish brush" class="w-full h-48 object-cover">
+          <div class="p-4"><h3 class="font-semibold">Wood Dish Brush</h3><p class="text-green-600">$6.49</p></div>
+        </div>
+        <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition">
+          <img src="./Images/dishwash.jpg" alt="Lemon dish soap" class="w-full h-48 object-cover">
+          <div class="p-4"><h3 class="font-semibold">Lemon Dish Soap</h3><p class="text-green-600">$7.99</p></div>
+        </div>
+        <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition">
+          <img src="./Images/cutlary.jpg" alt="Bamboo cutlery" class="w-full h-48 object-cover">
+          <div class="p-4"><h3 class="font-semibold">Bamboo Cutlery Set</h3><p class="text-green-600">$12.49</p></div>
+        </div>
+        <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition">
+          <img src="./Images/MyEcoBag.jpg" alt="Reusable storage bags" class="w-full h-48 object-cover">
+          <div class="p-4"><h3 class="font-semibold">Reusable Storage Bags</h3><p class="text-green-600">$9.50</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORY 4 -->
+  <section class="bg-green-50 py-12">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-3xl font-bold text-center text-gray-800 mb-2">♻️ Zero Waste & Reusables</h2>
+      <p class="text-center text-gray-500 mb-8">Say goodbye to single-use plastics with these sustainable swaps.</p>
+      <div class="grid grid-cols-2 md:grid-cols-3 gap-6">
+        <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition">
+          <img src="./Images/stow.webp" alt="Metal straws" class="w-full h-48 object-cover">
+          <div class="p-4"><h3 class="font-semibold">Metal Straw Set</h3><p class="text-green-600">$6.99</p></div>
+        </div>
+        <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition">
+          <img src="./Images/cup.webp" alt="Reusable coffee cup" class="w-full h-48 object-cover">
+          <div class="p-4"><h3 class="font-semibold">Reusable Coffee Cup</h3><p class="text-green-600">$11.49</p></div>
+        </div>
+        <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition">
+          <img src="./Images/baggg.jpg" alt="Cotton tote bags" class="w-full h-48 object-cover">
+          <div class="p-4"><h3 class="font-semibold">Cotton Tote Bag Set</h3><p class="text-green-600">$8.99</p></div>
+        </div>
+        <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition">
+          <img src="./Images/jarset.avif" alt="Glass jars" class="w-full h-48 object-cover">
+          <div class="p-4"><h3 class="font-semibold">Glass Jar Set</h3><p class="text-green-600">$14.25</p></div>
+        </div>
+        <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition">
+          <img src="./Images/towel.jpeg" alt="Organic towel" class="w-full h-48 object-cover">
+          <div class="p-4"><h3 class="font-semibold">Organic Towel</h3><p class="text-green-600">$15.99</p></div>
+        </div>
+        <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition">
+          <img src="./Images/containers.jpg" alt="Reusable containers" class="w-full h-48 object-cover">
+          <div class="p-4"><h3 class="font-semibold">Reusable Containers</h3><p class="text-green-600">$17.49</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ <!-- CATEGORY 5: Fruits & Vegetables -->
+<section class="bg-white py-12">
+  <div class="max-w-7xl mx-auto px-6">
+    <h2 class="text-3xl font-bold text-center text-gray-800 mb-2">🥦 Fruits & Vegetables</h2>
+    <p class="text-center text-gray-500 mb-8">Fresh, organic produce delivered from local farms.</p>
+    <div class="grid grid-cols-2 md:grid-cols-3 gap-6">
+      <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition">
+        <img src="./Images/apples.jpg" alt="Organic Apples" class="w-full h-48 object-cover">
+        <div class="p-4"><h3 class="font-semibold">Organic Apples</h3><p class="text-green-600">$3.99 / lb</p></div>
+      </div>
+      <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition">
+        <img src="./Images/banana.jpeg" alt="Organic Bananas" class="w-full h-48 object-cover">
+        <div class="p-4"><h3 class="font-semibold">Organic Bananas</h3><p class="text-green-600">$2.49 / bunch</p></div>
+      </div>
+      <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition">
+        <img src="./Images/tomato.webp" alt="Fresh Tomatoes" class="w-full h-48 object-cover">
+        <div class="p-4"><h3 class="font-semibold">Fresh Tomatoes</h3><p class="text-green-600">$2.99 / lb</p></div>
+      </div>
+      <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition">
+        <img src="./Images/spinach.avif" alt="Organic Spinach" class="w-full h-48 object-cover">
+        <div class="p-4"><h3 class="font-semibold">Organic Spinach</h3><p class="text-green-600">$4.49 / bunch</p></div>
+      </div>
+      <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition">
+        <img src="./Images/carrots.jpg" alt="Carrots" class="w-full h-48 object-cover">
+        <div class="p-4"><h3 class="font-semibold">Farm Fresh Carrots</h3><p class="text-green-600">$3.25 / bag</p></div>
+      </div>
+      <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition">
+        <img src="./Images/avacado.jpg" alt="Avocado" class="w-full h-48 object-cover">
+        <div class="p-4"><h3 class="font-semibold">Organic Avocados</h3><p class="text-green-600">$1.99 each</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CATEGORY 6: Subscription Plans -->
+<section class="bg-green-50 py-12">
+  <div class="max-w-7xl mx-auto px-6">
+    <h2 class="text-3xl font-bold text-center text-gray-800 mb-2">📦 Subscription Plans</h2>
+    <p class="text-center text-gray-500 mb-8">Set it once — get fresh, sustainable products every month!</p>
+    <div class="grid grid-cols-2 md:grid-cols-3 gap-6">
+      <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition">
+        <img src="./Images/ss1.jpg" alt="Starter Box" class="w-full h-48 object-cover">
+        <div class="p-4"><h3 class="font-semibold">Starter Eco Box</h3><p class="text-green-600">$24.99 / month</p></div>
+      </div>
+      <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition">
+        <img src="./Images/vegbox2.webp" alt="Family Box" class="w-full h-48 object-cover">
+        <div class="p-4"><h3 class="font-semibold">Family Essentials Box</h3><p class="text-green-600">$49.99 / month</p></div>
+      </div>
+      <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition">
+        <img src="./Images/beauty.webp" alt="Beauty Box" class="w-full h-48 object-cover">
+        <div class="p-4"><h3 class="font-semibold">Natural Beauty Box</h3><p class="text-green-600">$39.99 / month</p></div>
+      </div>
+      <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition">
+        <img src="./Images/zerowaste.jpeg" alt="Zero Waste Box" class="w-full h-48 object-cover">
+        <div class="p-4"><h3 class="font-semibold">Zero Waste Starter</h3><p class="text-green-600">$29.99 / month</p></div>
+      </div>
+      <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition">
+        <img src="./Images/premium.webp" alt="Premium Box" class="w-full h-48 object-cover">
+        <div class="p-4"><h3 class="font-semibold">Premium Lifestyle Box</h3><p class="text-green-600">$59.99 / month</p></div>
+      </div>
+      <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition">
+        <img src="./Images/bigs.jpeg" alt="Fresh Produce Box" class="w-full h-48 object-cover">
+        <div class="p-4"><h3 class="font-semibold">Weekly Fresh Produce</h3><p class="text-green-600">$34.99 / week</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+</main>
+
+
+  <!----- -----------------------------------------------------------FOOTER ----------------------------------------------------------------------------->
+  <footer class="bg-gray-900 text-white">
+    <div class="max-w-7xl mx-auto py-8 px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+        <div>
+          <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="./products.html" class="hover:text-green-400">Shop</a></li>
+            <li><a href="./subcription.html" class="hover:text-green-400">Our Box Plans</a></li>
+            <li><a href="./about.html" class="hover:text-green-400">The GreenVine Story</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-lg font-semibold mb-4">Support</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="./contact.html" class="hover:text-green-400">Contact Us</a></li>
+            <li><a href="#" class="hover:text-green-400">Shipping & Returns</a></li>
+            <li><a href="#" class="hover:text-green-400">Privacy Policy</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-lg font-semibold mb-4">Get In Touch</h4>
+          <p class="text-sm">Email: info@greenvinemarket.com</p>
+          <p class="text-sm mt-2"><a href="#" class="hover:text-green-400">Accessibility Statement (WCAG)</a></p>
+        </div>
+        <div class="col-span-2 md:col-span-1">
+          <h4 class="text-lg font-semibold mb-4">Stay Green</h4>
+          <form>
+            <input type="email" placeholder="Enter your email" class="w-full p-2 rounded-lg text-gray-900 focus:ring-2 focus:ring-green-500">
+            <button type="submit" class="mt-3 w-full p-2 rounded-lg bg-green-600 hover:bg-green-700 transition font-medium">Subscribe</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="mt-8 pt-4 border-t border-gray-700 text-center text-sm">
+        &copy; <span id="current-year"></span> GreenVine Market. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      document.getElementById('current-year').textContent = new Date().getFullYear();
+      const menuButton = document.getElementById('mobile-menu-button');
+      const mobileMenu = document.getElementById('mobile-menu');
+      menuButton.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+    });
+  </script>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

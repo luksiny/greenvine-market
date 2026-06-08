@@ -1,0 +1,32 @@
+[
+  [
+    {
+      "id": 1,
+      "name": "Organic Apples",
+      "category": "Fruits",
+      "price": 2.5,
+      "description": "Fresh and sweet organic apples"
+    },
+    {
+      "id": 2,
+      "name": "Organic Carrots",
+      "category": "Vegetables",
+      "price": 1.8,
+      "description": "Crunchy and fresh carrots from GreenVine farm"
+    },
+    {
+      "id": 3,
+      "name": "Homemade Honey",
+      "category": "Homemade Goods",
+      "price": 5,
+      "description": "Pure organic honey made locally"
+    }
+  ],
+  {
+    "id": 2,
+    "name": "Organic Mangoes",
+    "category": "Fruits & Vegetables",
+    "price": 2.99,
+    "description": "Sweet organic mangoes freshly picked from GreenVine farms"
+  }
+]

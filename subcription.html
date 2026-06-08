@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All Products | GreenVine Market</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+/>
+
+  <link rel="stylesheet" href="/src/style.css">
+
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+  </style>
+</head>
+
+<body class="bg-gray-50 text-gray-800 antialiased">
+
+  <!-- HEADER -->
+<header class="bg-green-700 text-white shadow-md sticky top-0 z-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex justify-between items-center h-16">
+
+        <!-- Theme Toggle (Visible on both desktop and mobile) -->
+    <button id="theme-toggle" 
+  class="p-2 rounded-full text-white hover:text-green-300 focus:outline-none focus:ring-2 focus:ring-green-300 transition"
+  aria-label="Toggle dark mode">
+  <i id="theme-icon" class="fas fa-moon text-xl"></i>
+    </button>
+
+      
+      <!-- Logo -->
+      <div class="flex items-center space-x-2">
+        <img src="./Images/logo.png" alt="GreenVine Market Logo" class="h-10 w-10 object-contain">
+        <a href="./index.html" class="text-2xl font-bold hover:text-green-300 transition">GreenVine Market</a>
+      </div>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden md:flex space-x-6 font-medium">
+        <a href="./index.html" class="hover:text-green-300 transition p-2 rounded-lg" aria-current="page">Home</a>
+        <a href="./products.html" class="hover:text-green-300 transition p-2 rounded-lg">Shop</a>
+        <a href="./subcription.html" class="hover:text-green-300 transition p-2 rounded-lg">Subscription</a>
+        <a href="./about.html" class="hover:text-green-300 transition p-2 rounded-lg">Our Mission</a>
+        <a href="./contact.html" class="hover:text-green-300 transition p-2 rounded-lg">Contact</a>
+      </nav>
+
+      
+      <button id="mobile-menu-button" class="md:hidden flex items-center p-2 rounded-md focus:outline-none focus:ring-2 focus:ring-inset focus:ring-green-300" aria-label="Toggle menu" aria-expanded="false">
+      
+        <svg id="hamburger-icon" class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+    
+        <svg id="close-icon" class="h-6 w-6 hidden" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+        </svg>
+      </button>
+
+    </div>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="hidden md:hidden bg-green-600">
+    <div class="px-2 pt-2 pb-3 space-y-1">
+      <a href="./index.html" class="block text-white bg-green-800 rounded-md py-2 px-3 font-medium" aria-current="page">Home</a>
+      <a href="./products.html" class="block text-white hover:bg-green-700 rounded-md py-2 px-3 font-medium">Shop</a>
+      <a href="./subcription.html" class="block text-white hover:bg-green-700 rounded-md py-2 px-3 font-medium">Subscription</a>
+      <a href="./about.html" class="block text-white hover:bg-green-700 rounded-md py-2 px-3 font-medium">Our Mission</a>
+      <a href="./contact.html" class="block text-white hover:bg-green-700 rounded-md py-2 px-3 font-medium">Contact</a>
+    </div>
+  </div>
+</header>
+
+ 
+ <main class="bg-gray-50">
+
+
+  <section class="text-center px-4 sm:px-6 lg:px-8">
+    <h1 class="text-5xl sm:text-6xl font-extrabold mb-4">Join Our Subscription Box</h1>
+    <p class="text-xl sm:text-2xl max-w-2xl mx-auto mb-8">
+      Receive a curated selection of eco-friendly products every month, delivered straight to your door.
+    </p>
+    
+  </section>
+
+  <!-- Subscription Plans -->
+  <section id="subscriptions" class="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+    <h2 class="text-4xl sm:text-5xl font-extrabold text-gray-900 text-center mb-12">Choose Your Plan</h2>
+    
+    <div class="grid sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+      <!-- Plan Card 1 -->
+      <div class="bg-white rounded-2xl shadow-xl overflow-hidden p-6 text-center hover:scale-105 transition-transform duration-300">
+        <img src="./Images/ss1.jpg" alt="Basic Subscription Box" class="w-full h-64 object-cover rounded-xl mb-6">
+        <h3 class="text-2xl font-bold text-gray-900 mb-2">Basic Box</h3>
+        <p class="text-gray-700 mb-4">A small selection of eco-friendly essentials to get you started.</p>
+        <p class="text-xl text-green-600 font-semibold mb-4">$19.99 / month</p>
+        <button class="bg-green-600 text-white font-semibold py-2 px-6 rounded-full hover:bg-green-700 transition">
+          Subscribe Now
+        </button>
+      </div>
+
+      <!-- Plan Card 2 -->
+      <div class="bg-white rounded-2xl shadow-xl overflow-hidden p-6 text-center hover:scale-105 transition-transform duration-300">
+        <img src="./Images/kitchenss.webp" alt="Standard Subscription Box" class="w-full h-64 object-cover rounded-xl mb-6">
+        <h3 class="text-2xl font-bold text-gray-900 mb-2">Standard Box</h3>
+        <p class="text-gray-700 mb-4">A moderate selection of eco-friendly products for your sustainable lifestyle.</p>
+        <p class="text-xl text-green-600 font-semibold mb-4">$34.99 / month</p>
+        <button class="bg-green-600 text-white font-semibold py-2 px-6 rounded-full hover:bg-green-700 transition">
+          Subscribe Now
+        </button>
+      </div>
+
+      <!-- Plan Card 3 -->
+      <div class="bg-white rounded-2xl shadow-xl overflow-hidden p-6 text-center hover:scale-105 transition-transform duration-300">
+        <img src="./Images/beauty.webp" alt="Premium Subscription Box" class="w-full h-64 object-cover rounded-xl mb-6">
+        <h3 class="text-2xl font-bold text-gray-900 mb-2">Premium Box</h3>
+        <p class="text-gray-700 mb-4">A full curated experience with premium eco-friendly products every month.</p>
+        <p class="text-xl text-green-600 font-semibold mb-4">$49.99 / month</p>
+        <button class="bg-green-600 text-white font-semibold py-2 px-6 rounded-full hover:bg-green-700 transition">
+          Subscribe Now
+        </button>
+      </div>
+      <!-- Plan Card 4 -->
+      <div class="bg-white rounded-2xl shadow-xl overflow-hidden p-6 text-center hover:scale-105 transition-transform duration-300">
+        <img src="./Images/veggies.jpg" alt="Premium Subscription Box" class="w-full h-64 object-cover rounded-xl mb-6">
+        <h3 class="text-2xl font-bold text-gray-900 mb-2">Premium Box</h3>
+        <p class="text-gray-700 mb-4">A full curated experience with premium eco-friendly products every month.</p>
+        <p class="text-xl text-green-600 font-semibold mb-4">$49.99 / month</p>
+        <button class="bg-green-600 text-white font-semibold py-2 px-6 rounded-full hover:bg-green-700 transition">
+          Subscribe Now
+        </button>
+      </div>
+
+
+
+    </div>
+  </section>
+
+</main>
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <!----- -----------------------------------------------------------FOOTER ----------------------------------------------------------------------------->
+  <footer class="bg-gray-900 text-white">
+    <div class="max-w-7xl mx-auto py-8 px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+        <div>
+          <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="./products.html" class="hover:text-green-400">Shop</a></li>
+            <li><a href="./subscription.html" class="hover:text-green-400">Our Box Plans</a></li>
+            <li><a href="./about.html" class="hover:text-green-400">The GreenVine Story</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-lg font-semibold mb-4">Support</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="./contact.html" class="hover:text-green-400">Contact Us</a></li>
+            <li><a href="#" class="hover:text-green-400">Shipping & Returns</a></li>
+            <li><a href="#" class="hover:text-green-400">Privacy Policy</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-lg font-semibold mb-4">Get In Touch</h4>
+          <p class="text-sm">Email: info@greenvinemarket.com</p>
+          <p class="text-sm mt-2"><a href="#" class="hover:text-green-400">Accessibility Statement (WCAG)</a></p>
+        </div>
+        <div class="col-span-2 md:col-span-1">
+          <h4 class="text-lg font-semibold mb-4">Stay Green</h4>
+          <form>
+            <input type="email" placeholder="Enter your email" class="w-full p-2 rounded-lg text-gray-900 focus:ring-2 focus:ring-green-500">
+            <button type="submit" class="mt-3 w-full p-2 rounded-lg bg-green-600 hover:bg-green-700 transition font-medium">Subscribe</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="mt-8 pt-4 border-t border-gray-700 text-center text-sm">
+        &copy; <span id="current-year"></span> GreenVine Market. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      document.getElementById('current-year').textContent = new Date().getFullYear();
+      const menuButton = document.getElementById('mobile-menu-button');
+      const mobileMenu = document.getElementById('mobile-menu');
+      menuButton.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+    });
+  </script>
+  
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

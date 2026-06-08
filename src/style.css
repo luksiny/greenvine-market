@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 🌞 Default Light Mode */
+body {
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* 🌙 Dark Mode Styles */
+body.dark-mode {
+  background-color: #1a1a1a;
+  color: #f1f1f1;
+}
+
+body.dark-mode header {
+  background-color: #064e3b; /* Dark green */
+}
+
+body.dark-mode footer {
+  background-color: #0d0d0d;
+}
+
+body.dark-mode .bg-white {
+  background-color: #2b2b2b !important;
+}
+
+body.dark-mode .text-gray-900 {
+  color: #f5f5f5 !important;
+}
+
+body.dark-mode .text-gray-800 {
+  color: #e5e5e5 !important;
+}
+
+body.dark-mode .bg-gray-50 {
+  background-color: #121212 !important;
+}
+
+/* Smooth hover for icon */
+#theme-toggle:hover {
+  transform: scale(1.1);
+}
