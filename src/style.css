@@ -37,6 +37,30 @@ body.dark-mode .bg-gray-50 {
   background-color: #121212 !important;
 }
 
+body.dark-mode .bg-gray-100 {
+  background-color: #1a1a1a !important;
+}
+
+body.dark-mode .bg-green-50 {
+  background-color: #142a1e !important;
+}
+
+body.dark-mode .text-gray-700 {
+  color: #d1d5db !important;
+}
+
+body.dark-mode .text-gray-600 {
+  color: #9ca3af !important;
+}
+
+body.dark-mode .text-gray-500 {
+  color: #9ca3af !important;
+}
+
+body.dark-mode .text-gray-400 {
+  color: #9ca3af !important;
+}
+
 /* Smooth hover for icon */
 #theme-toggle:hover {
   transform: scale(1.1);
